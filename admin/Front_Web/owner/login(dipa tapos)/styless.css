@@ -1,0 +1,31 @@
+@import url();
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #E7E3DE;
+    ;
+}
+.card{
+
+    position: relative;
+    width: 750px;
+    height: 450px;
+    background: transparent;
+    border: 2px solid black;
+
+}
+
+.card .form-group{
+    left: 0%;
+    padding: 0 40px;
+}
